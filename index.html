@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hamster Clicker — 1-bosqich</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ui">
+    <header class="top">
+      <div class="level-badge">LEVEL <span id="level">1</span></div>
+      <button class="reset" id="resetBtn">Restart</button>
+    </header>
+
+    <main class="center">
+      <div class="counter-box">
+         <img id="miniCoin" class="mini-coin" src="tanga.png" alt="mini coin" />
+        <h1 class="counter" id="counter">0</h1>
+       
+      </div>
+
+      <div class="coin">
+        <img id="mainCoin" src="tanga.png" alt="coin" />
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-info">
+          <span id="progressText">0 / 1000</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- coin rain layer -->
+  <div class="coin-rain" id="coinRain"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
